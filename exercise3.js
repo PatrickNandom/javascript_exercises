@@ -47,7 +47,14 @@ if (number % 3 === 0 && number % 5 === 0) {
 let subject1 = 78;
 let subject2 = 85;
 let subject3 = 92;
-let average = (subject1 + subject2 + subject3) / 3;
+// let average = (subject1 + subject2 + subject3) / 3;
+let arrSubjects = [subject1, subject2, subject3];
+let total = 0;
+for (let i = 0; i < arrSubjects.length; i++) {
+  total += arrSubjects[i];
+}
+
+let average = total / arrSubjects.length;
 
 if (average >= 90) {
   console.log("Excellent");

@@ -1,7 +1,7 @@
 // Question 1
-let firstName = "John";
-let lastName = "Doe";
-let age = 25;
+let firstName = "Nandom";
+let lastName = "Molshakat";
+let age = 28;
 console.log(
   "My name is " +
     firstName +
